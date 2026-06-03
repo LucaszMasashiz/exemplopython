@@ -127,7 +127,7 @@ p {{
 <div class="card">
 
     <div class="badge">
-        Deploy via Git no Painel ICP!
+        Deploy via Git no Painel ICP
     </div>
 
     <h1>
